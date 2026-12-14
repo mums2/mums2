@@ -713,10 +713,10 @@ dist <- dist_ms2(
   score_params = modified_cosine_params(0.5), min_peaks = 0, number_of_threads = 2)
 
 dist
-#>   i   j       dist
-#> 1 1   2 0.05989299
-#> 2 1   3 0.06767390
-#> 3 1 341 0.19118126
+#>   i j       dist
+#> 1 1 2 0.05989299
+#> 2 1 3 0.06767390
+#> 3 1 5 0.06993205
 #>  [ reached 'max' / getOption("max.print") -- omitted 59731 rows ]
 ```
 
